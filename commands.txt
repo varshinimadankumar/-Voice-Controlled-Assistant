@@ -1,0 +1,21 @@
+List of Supported Commands ✅
+
+Here are the commands assistant currently supports:
+
+"time" → Tells the current time
+
+"date" → Tells today’s date
+
+"open notepad" → Opens Notepad
+
+"open browser" → Opens default browser at Google
+
+"search <query>" → Searches Google for your query
+
+"joke" → Tells a random joke
+
+"news" → Reads top 5 headlines (News API required)
+
+"note" → Saves spoken text into notes.txt
+
+"exit / quit / stop" → Exits the assistant
